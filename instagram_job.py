@@ -8,6 +8,7 @@ from config import BEARER_TOKEN, ACCOUNT_ID
 
 
 def get_latest_instagram_job():
+
     headers = {
         "accept": "application/json, text/plain, */*",
         "accept-language": "en-US,en;q=0.9",
@@ -15,14 +16,11 @@ def get_latest_instagram_job():
         "content-type": "application/json;charset=utf-8",
         "origin": "https://app.golike.net",
         "priority": "u=1, i",
-        "sec-ch-ua": '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"',
-        "sec-ch-ua-mobile": "?1",
-        "sec-ch-ua-platform": '"Android"',
         "sec-fetch-dest": "empty",
         "sec-fetch-mode": "cors",
         "sec-fetch-site": "same-site",
-        "t": "VFZSak1VNVVWWHBOZW1NMVRuYzlQUT09",
-        "user-agent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36",
+        "t": "VFZSak1VNXFUVEpOYWxFelRXYzlQUT09",
+        "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
     }
 
     params = {
